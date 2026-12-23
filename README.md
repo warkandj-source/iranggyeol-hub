@@ -23,9 +23,11 @@
 | 01 | 제주 한라봉 3kg (가정용 품위) | 26,900원 | `toss.shopping/i/2837981923` | `link.coupang.com/a/jF8Z7HSR2W` |
 | 02 | 포항 자숙홍게 A급 3kg | 28,900원 | `toss.shopping/i/2837993167` | `link.coupang.com/a/jF8ZoIIi9k` |
 | 03 | 통영 생굴 1kg | 17,900원 | `toss.shopping/i/2839784183` | `link.coupang.com/a/jF8VGQQnBY` |
-| 04 | 저온압착 참기름 | 판매처 확인 | `toss.shopping/i/2825869173` | `link.coupang.com/a/jA3tMJmPy8` |
-| 05 | 1++ 한우 선물세트 | 판매처 확인 | `toss.shopping/i/2826059509` | `link.coupang.com/a/jA3uy8f6Hc` |
-| 06 | 제주 감귤 로얄과 | 판매처 확인 | `toss.shopping/i/2826027249` | `link.coupang.com/a/jA3z6Ka6nY` |
+| 04 | 저온압착 참기름 | 12,900원~ (1병 12,900원 · 2병 18,900원) | `toss.shopping/i/2825869173` | `link.coupang.com/a/jA3tMJmPy8` |
+| 05 | 1++ 한우 선물세트 | 129,000원~ (800g 129,000원 · 1kg 169,000원) | `toss.shopping/i/2826059509` | `link.coupang.com/a/jA3uy8f6Hc` |
+| 06 | 제주 감귤 로얄과 | 11,900원~ (3kg 11,900원 · 5kg 16,900원) | `toss.shopping/i/2826027249` | `link.coupang.com/a/jA3z6Ka6nY` |
+
+- 가격 기준: 01~03번은 2026-12-22 KST, 04~06번은 2026-12-23 KST 토스쇼핑 판매가 확인 기준
 
 품절·시즌 종료 상품(제주 황금향 특품, 제주 홍매향 특품)은 넣지 않습니다.
 
